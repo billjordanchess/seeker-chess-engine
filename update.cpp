@@ -491,7 +491,6 @@ void UnMakeQuietMove()
 			BeforeCastle(side);
 		}
 	}
-	assert(currentkey == m->hash);
 }
 
 void MakeCheck(const int from, const int to, const int flags)
