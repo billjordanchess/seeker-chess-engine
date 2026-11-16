@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37827.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Seeker", "Seeker.vcxproj", "{064B8F0C-4D13-4741-8644-2715F70A5664}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{064B8F0C-4D13-4741-8644-2715F70A5664}.Debug|x64.ActiveCfg = Debug|x64
+		{064B8F0C-4D13-4741-8644-2715F70A5664}.Debug|x64.Build.0 = Debug|x64
+		{064B8F0C-4D13-4741-8644-2715F70A5664}.Debug|x86.ActiveCfg = Debug|Win32
+		{064B8F0C-4D13-4741-8644-2715F70A5664}.Debug|x86.Build.0 = Debug|Win32
+		{064B8F0C-4D13-4741-8644-2715F70A5664}.Release|x64.ActiveCfg = Release|x64
+		{064B8F0C-4D13-4741-8644-2715F70A5664}.Release|x64.Build.0 = Release|x64
+		{064B8F0C-4D13-4741-8644-2715F70A5664}.Release|x86.ActiveCfg = Release|Win32
+		{064B8F0C-4D13-4741-8644-2715F70A5664}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3A8A5499-CFB6-4CB9-B7AB-764018AEF991}
+	EndGlobalSection
+EndGlobal
